@@ -1,4 +1,4 @@
-# Invoice Reconciliation Agent
+# Invoice Reconciliation Agent;
 
 An AI agent that checks a restaurant's supplier invoices against the agreed price lists,
 contracts, delivery notes and a dated VAT table. It proposes a flag for each anomaly, with the
